@@ -1,0 +1,79 @@
+.smileList {
+  max-width: 650px;
+  width: 100%;
+  margin: 0 auto 40px;
+  padding: 15px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.smileItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.count {
+  font-weight: 500;
+  font-size: 26px;
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 50px;
+}
+
+.button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.buttonCheckWinner {
+  max-width: 150px;
+  width: 100%;
+  height: 50px;
+  background-color: #644caf;
+  color: white;
+}
+
+.buttonCheckWinner:hover {
+  background-color: #513aa2;
+  transform: scale(1.05);
+}
+
+.buttonCheckWinner:active {
+  transform: scale(0.98);
+}
+
+.buttonClear {
+  max-width: 150px;
+  background-color: #f44336;
+  color: white;
+  height: 50px;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  letter-spacing: 0.5px;
+}
+
+.buttonClear:hover {
+  background-color: #d32f2f;
+  transform: scale(1.03);
+}
+
+.buttonClear:active {
+  transform: scale(0.96);
+}

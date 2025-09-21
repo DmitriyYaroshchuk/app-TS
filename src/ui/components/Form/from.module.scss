@@ -1,0 +1,36 @@
+.form {
+  background: #fff;
+  padding: 10px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.label {
+  width: 100%;
+}
+
+.input {
+  min-height: 25px;
+  padding: 10px;
+  width: 100%;
+  border: 1px solid;
+}
+
+.btnAdd {
+  max-width: 150px;
+  background: #2929dd;
+}
+
+.btnSave {
+  max-width: 150px;
+  background: #008718;
+}
+
+.btnCancel {
+  max-width: 150px;
+  background: #ff9800;
+  margin-right: 20px;
+}

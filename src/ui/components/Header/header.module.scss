@@ -1,0 +1,25 @@
+.header {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  border-bottom: 1px solid #24d9fe;
+  margin: 0 auto 35px;
+}
+
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+}
+
+.header__list a {
+  color: white;
+  font-weight: 500;
+  font-size: 23px;
+  font-style: normal;
+  line-height: 1.1;
+  text-decoration: none;
+}
+
