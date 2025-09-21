@@ -1,69 +1,78 @@
-# React + TypeScript + Vite
+# React Portfolio Projects
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Добро пожаловать в моё портфолио проектов на React и TypeScript!  
+Здесь представлены четыре интерактивных приложения, разработанных с использованием современных технологий, таких как Redux Toolkit, Framer Motion, Axios и другие.
 
-Currently, two official plugins are available:
+## Проекты
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 1. Emoji Voting App 😃
+**Описание:**  
+Интерактивное приложение для голосования за смайлы. Пользователи могут выбирать смайлы, отслеживать количество голосов в реальном времени и определять победителя. Все данные сохраняются в `localStorage`, что позволяет сохранять прогресс между сессиями.
 
-## Expanding the ESLint configuration
+**Основные функции:**
+- Голосование за смайлы
+- Определение победителя
+- Сохранение результатов в `localStorage`
+- Анимации при обновлении счетчиков
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Технологии:**  
+React, TypeScript, Redux Toolkit, Framer Motion, localStorage
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+### 2. Countdown Timer App ⏳
+**Описание:**  
+Приложение обратного отсчета до полуночи с отображением часов, минут и секунд. Используются анимации для плавного обновления интерфейса и визуальной привлекательности таймера.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+**Основные функции:**
+- Отсчет времени в реальном времени
+- Анимации для плавного обновления
+- Поддержка часов, минут и секунд
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+**Технологии:**  
+React, TypeScript, Redux Toolkit, Framer Motion
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 3. Stopwatch Timer App ⏱️
+**Описание:**  
+Таймер с точностью до миллисекунд, поддерживающий старт, паузу, остановку, перезапуск и сохранение промежуточных результатов.
+
+**Основные функции:**
+- Старт, пауза и перезапуск таймера
+- Отображение часов, минут, секунд и миллисекунд
+- Сохранение промежуточных результатов
+- История времени с визуальной индикацией
+
+**Технологии:**  
+React, TypeScript, Redux Toolkit, Framer Motion
+
+---
+
+### 4. Todo List App 📝
+**Описание:**  
+Полнофункциональное приложение для управления задачами. Пользователи могут создавать, редактировать, удалять и отмечать выполненные задачи. Встроенная статистика и анимации элементов делают работу с приложением удобной и наглядной.
+
+**Основные функции:**
+- Добавление, редактирование и удаление задач
+- Отметка задач как выполненных
+- Статистика задач (всего/выполнено/не выполнено)
+- Анимации добавления и удаления задач
+- Работа с REST API через Axios
+
+**Технологии:**  
+React, TypeScript, Redux Toolkit, Axios, Framer Motion
+
+---
+
+## Общие технологии и инструменты
+- **React** – для построения интерфейса
+- **TypeScript** – типизация и безопасная разработка
+- **Redux Toolkit** – управление состоянием приложений
+- **Framer Motion** – анимации и плавные переходы
+- **Axios** – работа с REST API (для Todo App)
+- **localStorage** – хранение данных между сессиями (для Emoji Voting App)
+- **CSS Modules / SCSS** – стилизация компонентов
+
+---
+
